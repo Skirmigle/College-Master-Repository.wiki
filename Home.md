@@ -21,3 +21,6 @@ This tech journal follows the work completed during my assignments in the SYS-25
 
 ### [CSI-281 Code](https://github.com/Skirmigle/csi281)
 This repository documents the code I created during my assignments in the CSI-281 course at Champlain College, as such the repositories code is mainly comprised of implementations of data structures and/or algorithms in C++.
+
+### [CSI-281 Final Project Sudoku](https://github.com/Skirmigle/Sudoku-Solver-Generator)
+This repository contains the final project of the CSI-281 course at Champlain College.
